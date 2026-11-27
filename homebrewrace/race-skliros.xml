@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Skliros</name>
-		<update version="1.0.0">
+		<update version="1.0.1">
 			<file name="race-skliros.xml" url="https://raw.githubusercontent.com/kevdea247/HomebrewRace/main/homebrewrace/race-skliros.xml" />
 		</update>
 	</info>
@@ -15,7 +15,8 @@
 			<p><span class="feature">Alineamiento.</span> Eres neutral y velas por tu propio bienestar.</p>
 			<p><span class="feature">Tamaño.</span> Eres Grande; mides alrededor de 6,5 pies y pesas aproximadamente 200 kg.</p>
 			<p><span class="feature">Velocidad.</span> Tu velocidad caminando es de 30 pies y no se reduce por llevar armadura pesada.</p>
-			<p><span class="feature">Armadura natural.</span> Si te plantas y eres golpeado por un ataque no mágico, reduces el daño a la mitad.</p>
+			<p><span class="feature">Armadura natural.</span> Tu piel escamosa te otorga resistencia al daño cortante.</p>
+			<p><span class="feature">Posición defensiva.</span> Puedes gastar todo tu movimiento para cubrirte con tus escamas, lo que reduce a la mitad todo el daño no mágico que recibas hasta tu próximo turno.</p>
 			<p><span class="feature">Combate Skliro.</span> Tienes competencia con martillos de guerra y espadones. No puedes llevar escudo.</p>
 			<p><span class="feature">Idiomas.</span> Puedes hablar, leer y escribir en común.</p>
 		</description>
@@ -31,14 +32,16 @@
 	</element>
 	<element name="Armadura natural y combate Skliro" type="Racial Trait" source="HomebrewRace" id="ID_HOMEBREWRACE_RACIAL_TRAIT_SKLIROS">
 		<description>
-			<p><b>Armadura natural.</b> Si te plantas y eres golpeado por un ataque no mágico, reduces el daño a la mitad.</p>
+			<p><b>Armadura natural.</b> Tu piel escamosa te otorga resistencia al daño cortante.</p>
+			<p><b>Posición defensiva.</b> Puedes gastar todo tu movimiento para cubrirte con tus escamas, lo que reduce a la mitad todo el daño no mágico que recibas hasta tu próximo turno.</p>
 			<p><b>Combate Skliro.</b> Tienes competencia con martillos de guerra y espadones. No puedes llevar escudo.</p>
 			<p><b>Velocidad.</b> Llevar armadura pesada no reduce tu velocidad.</p>
 		</description>
 		<sheet>
-			<description>Reduce a la mitad el daño de un ataque no mágico al plantarte; competencia con martillos de guerra y espadones; no puedes llevar escudo; armadura pesada no reduce tu velocidad.</description>
+			<description>Resistencia al daño cortante; puedes gastar todo tu movimiento para cubrirte con tus escamas y reducir a la mitad el daño no mágico hasta tu próximo turno; competencia con martillos de guerra y espadones; no puedes llevar escudo; armadura pesada no reduce tu velocidad.</description>
 		</sheet>
 		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_SLASHING" />
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_WARHAMMER" />
 			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_GREATSWORD" />
 		</rules>

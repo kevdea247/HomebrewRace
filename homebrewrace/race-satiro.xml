@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Sátiro</name>
-		<update version="1.0.0">
+		<update version="1.0.2">
 			<file name="race-satiro.xml" url="https://raw.githubusercontent.com/kevdea247/HomebrewRace/main/homebrewrace/race-satiro.xml" />
 		</update>
 	</info>
@@ -14,30 +14,35 @@
 			<p><span class="feature">Edad.</span> Alcanzas la madurez alrededor de los 16 años y vives aproximadamente 100 años.</p>
 			<p><span class="feature">Alineamiento.</span> La mayoría son legales y profundamente religiosos.</p>
 			<p><span class="feature">Tamaño.</span> Eres Mediano.</p>
-			<p><span class="feature">Velocidad.</span> Tu velocidad caminando es de 30 pies. Tienes velocidad trepando de 30 pies.</p>
+			<p><span class="feature">Velocidad.</span> Tu velocidad caminando es de 30 pies.</p>
 			<p><span class="feature">Carga.</span> Si te mueves al menos 10 pies en línea recta hacia un objetivo y lo golpeas con un ataque cuerpo a cuerpo durante el mismo turno, infliges 1d6 de daño adicional. Aumenta a 2d6 al nivel 7, 3d6 al nivel 13 y 4d6 al nivel 17.</p>
-			<p><span class="feature">Caminar por paredes.</span> Eres un escalador excelente. En una pendiente puedes realizar acciones y moverte normalmente como si estuvieras en terreno normal.</p>
-			<p><span class="feature">Idiomas.</span> Puedes hablar, leer y escribir en común y silvano.</p>
+			<p><span class="feature">Cuernos.</span> Tus cuernos cuentan como un arma con la que tienes competencia e infligen 1d6 de daño contundente.</p>
+			<p><span class="feature">Digestión.</span> Gracias a tu excelente sistema digestivo, puedes comer cualquier tipo de planta y eres inmune a ser envenenado por comida.</p>
+			<p><span class="feature">Fe.</span> Tu enorme fervor en tus dioses te otorga resistencia a ser hechizado o asustado.</p>
+			<p><span class="feature">Caminar por paredes.</span> Eres un escalador excelente. Mientras estés en una pendiente de menos de 90 grados, puedes realizar cualquier acción y moverte normalmente como si estuvieras en terreno normal.</p>
+			<p><span class="feature">Idiomas.</span> Puedes hablar, leer y escribir en común y, si eres paladín, clérigo o brujo, también en satírico sagrado.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
 			<stat name="charisma" value="2" />
 			<stat name="wisdom" value="1" />
 			<stat name="innate speed" value="30" bonus="base" />
-			<stat name="innate speed:climb" value="30" bonus="base" />
 			<grant type="Size" id="ID_SIZE_MEDIUM" />
 			<grant type="Language" id="ID_LANGUAGE_COMMON" />
-			<grant type="Language" id="ID_LANGUAGE_SYLVAN" />
 			<grant type="Racial Trait" id="ID_HOMEBREWRACE_RACIAL_TRAIT_SATIRO" />
 		</rules>
 	</element>
 	<element name="Carga y caminar por paredes" type="Racial Trait" source="HomebrewRace" id="ID_HOMEBREWRACE_RACIAL_TRAIT_SATIRO">
 		<description>
 			<p><b>Carga.</b> Si te mueves al menos 10 pies en línea recta hacia un objetivo y lo golpeas con un ataque cuerpo a cuerpo durante el mismo turno, infliges 1d6 de daño adicional. Aumenta a 2d6 al nivel 7, 3d6 al nivel 13 y 4d6 al nivel 17.</p>
-			<p><b>Caminar por paredes.</b> Eres un escalador excelente. En una pendiente puedes realizar acciones y moverte normalmente como si estuvieras en terreno normal.</p>
+			<p><b>Cuernos.</b> Tus cuernos cuentan como un arma con la que tienes competencia e infligen 1d6 de daño contundente.</p>
+			<p><b>Digestión.</b> Gracias a tu excelente sistema digestivo, puedes comer cualquier tipo de planta y eres inmune a ser envenenado por comida.</p>
+			<p><b>Fe.</b> Tu enorme fervor en tus dioses te otorga resistencia a ser hechizado o asustado.</p>
+			<p><b>Caminar por paredes.</b> Eres un escalador excelente. Mientras estés en una pendiente de menos de 90 grados, puedes realizar cualquier acción y moverte normalmente como si estuvieras en terreno normal.</p>
+			<p><b>Idiomas.</b> Puedes hablar, leer y escribir en común y, si eres paladín, clérigo o brujo, también en satírico sagrado.</p>
 		</description>
 		<sheet>
-			<description>Carga: daño adicional 1d6 (2d6 a nivel 7, 3d6 a nivel 13 y 4d6 a nivel 17) tras avanzar 10 pies en línea recta y acertar un ataque cuerpo a cuerpo. Caminas por paredes y pendientes.</description>
+			<description>Carga: daño adicional 1d6 (2d6 a nivel 7, 3d6 a nivel 13 y 4d6 a nivel 17) tras avanzar 10 pies en línea recta y acertar un ataque cuerpo a cuerpo; cuernos 1d6 contundente; puedes comer cualquier planta; resistencia a ser hechizado o asustado; caminas por paredes y pendientes.</description>
 		</sheet>
 	</element>
 </elements>
